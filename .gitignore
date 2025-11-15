@@ -1,9 +1,9 @@
-# Byte-compiled / optimized / DLL files
+
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Django stuff:
+
 *.log
 *.pot
 *.pyc
@@ -14,29 +14,28 @@ __pycache__/
 media/
 static/
 
-# dotenv environment variables file
+
 .env
 
-# virtualenv
+
 venv/
 ENV/
 env/
 .venv/
 *.egg-info/
 
-# mypy
+
 .mypy_cache/
 .dmypy.json
 dmypy.json
 
-# pyright
+
 .pyright/
 
-# VS Code settings
+
 .vscode/
 
-# macOS
 .DS_Store
 
-# Windows
+
 Thumbs.db
