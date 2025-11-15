@@ -1,4 +1,4 @@
-#!/mnt/c/Users/user/Desktop/newroject/venv/bin/python3
+#!/home/leo/geekspro/venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
